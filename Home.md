@@ -1,1 +1,1 @@
-Welcome to the Gsabers-Remastered wiki!
+Find some info about this mod

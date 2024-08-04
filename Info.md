@@ -1,1 +1,1 @@
-Welcome to the Gsabers-Remastered wiki!
+Here is where you can find all the info about Gsabers

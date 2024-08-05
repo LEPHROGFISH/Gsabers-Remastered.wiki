@@ -1,11 +1,11 @@
-#Use
+# Use
 > * **On/Off: Click A on your controller(May vary based depending on your controller)**
 
-#Customization:
+# Customization:
 > * **Change Color: Click the color that you want and there you go**
 > * **Hilt(Body of saber): Click the hilt that you want and there you go**
 
-#Settings:
+# Settings:
 > * **Hide: Hides & mutes the lightsaber**
 > * **Mute: Turns all of the sound off of the lightsaber**
 > * **Lock: Turn customization controls off so you can't change your combo**

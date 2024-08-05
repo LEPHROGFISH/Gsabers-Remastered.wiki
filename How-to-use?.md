@@ -1,4 +1,4 @@
-# Use
+# Use:
 > * **On/Off: Click A on your controller(May vary based depending on your controller)**
 
 # Customization:

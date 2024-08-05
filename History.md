@@ -7,4 +7,4 @@ This mod started in may of 2023 then received about 2 update before the current
 ![V2](https://github.com/LEPHROGFISH/Gsabers-Remastered/blob/main/imgs/GSabers2.gif?raw=true)
 
 # 2nd Update
-![Now](https://cdn.discordapp.com/attachments/810717544263974932/1200861504757584014/GSaberImg.png?ex=66b111ed&is=66afc06d&hm=606c65672808f63cfaea8b450bd828ed3957584dbc24d19c2fac54536d987b79&)
+![V3](https://github.com/LEPHROGFISH/Gsabers-Remastered/blob/main/imgs/GSaberImg.png?raw=true)
